@@ -1,5 +1,12 @@
 # @docx-editor.dev/pro
 
+## 2.46.0
+
+### Patch Changes
+
+- d6cf0d1: Keep focused comment drafts and replies above floating controls when the editor uses bottom scroll padding.
+- Updated dependencies: @docx-editor.dev/core@2.46.0, @docx-editor.dev/react@2.46.0, @docx-editor.dev/vue@2.46.0
+
 ## 2.45.1
 
 No changes in this release.

@@ -1,5 +1,21 @@
 # @docx-editor.dev/core
 
+## 2.46.0
+
+### Minor Changes
+
+- 99869a3: PDF export keeps curved shape outlines smooth at high zoom. Vector shape points now expose optional cubic Bézier controls. Fixes #2891
+
+### Patch Changes
+
+- 653e4a4: Increase the contrast of paragraph marks, break marks, and tracked formatting underlines in dark mode. Fixes #2896
+- 8823653: The editor opens long documents and displays paragraph breaks faster. It updates offscreen page numbers in the background when the page count changes.
+- 38600f3: Text you type after a footnote or endnote number keeps the note text formatting, even after you delete the space. Fixes #2894
+- d2e497e: You can resize inline embedded objects with supported VML previews in editing mode. The editor keeps the original preview and object data. Fixes #2900
+- 08ad226: Review cards follow their text as pages load and stay accessible when many comments share a page. Drafts preserve unsent replies and track the selected words when a collaborator edits repeated text. Fixes #2887
+- 67fa4e0: Keep composed text in the correct paragraph when you type at the start of a line with a tab leader. Fixes #2895
+- Updated dependencies: @docx-editor.dev/i18n@2.46.0
+
 ## 2.45.1
 
 ### Patch Changes

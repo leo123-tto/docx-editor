@@ -1,5 +1,11 @@
 # @docx-editor.dev/docx-to-markdown
 
+## 2.46.0
+
+### Patch Changes
+
+- Updated dependencies: @docx-editor.dev/core@2.46.0, @docx-editor.dev/fonts@2.46.0
+
 ## 2.45.1
 
 ### Patch Changes

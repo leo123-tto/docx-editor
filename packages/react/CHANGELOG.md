@@ -1,5 +1,11 @@
 # @eigenpal/docx-js-editor
 
+## 2.46.0
+
+### Patch Changes
+
+- Updated dependencies: @docx-editor.dev/core@2.46.0, @docx-editor.dev/i18n@2.46.0
+
 ## 2.45.1
 
 ### Patch Changes
